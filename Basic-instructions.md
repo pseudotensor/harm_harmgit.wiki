@@ -10,3 +10,7 @@ Very basic instructions:
 4) make superclean ; make prep ; make -j 16
 5) mkdir run ; cd run ; cp ../grmhd . ; ./grmhd 1 1 1 1  # assuming mpi and openmp both on
 
+Basic code video instructions:
+https://www.youtube.com/watch?v=jERabN906jg
+https://www.youtube.com/watch?v=PUjjf3MdqCY
+https://www.youtube.com/watch?v=fFA1UH3UZIw
