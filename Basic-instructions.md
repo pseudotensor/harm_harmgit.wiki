@@ -1,3 +1,6 @@
+Code is under GPLv3.  In addition, private single-person use need not be made publicly available (as GPLv3), but any public use (e.g. publications) requires that any new code be publicly and freely available (e.g. at github) under the same license terms.  This is maximally open-source and copyleft.
+
+======
 HARM as described in McKinney et al. (2012) in master.  HARMRAD as described in McKinney et al. (2014) in koralinsert.
 
 See koralinsert branch /docs/quick_start_guide/* for tutorials on various aspects and utilities
